@@ -1,0 +1,272 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin:0; padding:0;
+	box-sizing: border-box;
+	font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	outline: none; border: none;
+	text-decoration: none;
+	text-transform: capitalize;
+	
+}
+
+
+html{
+	font-size: 62.5%;
+	scroll-behavior: smooth;
+	scrol-padding-top: 6rem;
+	overflow-x: hidden;
+	
+}
+
+section{
+	padding:2rem 9%;
+	
+	}
+
+.heading{
+	text-align: center;
+	font-size:14px;
+	color: #333333;
+	padding:1rem;
+	margin:2rem 0;
+	background: rgba(255,51,153,0.05);
+}
+
+
+btn{background-color:#0B0B0B;
+	  font-size: 20px;
+	  width: 150px;
+	  height: 50px;
+      border: none;	
+}
+
+btn:hover{background-color: #D9667D;
+transform: scale(1.5);
+box-shadow: 0 5px 15px white;	
+
+}
+
+header{
+	position: fixed;
+	top:0; left:0; right:0;
+	background: #F3ECD8;
+	padding:2rem 9%;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	z-index: 1000;
+	box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+}
+
+header .navbar a{
+    font-size: 2rem;
+    padding:0 1.5rem;
+    color: #666;
+}
+
+header .navbar a:hover{
+    color: #DF92A2;
+	
+}
+
+header #toggler{
+    display: none;
+	
+}
+
+.home{
+	display: flex;
+	align-items: center;
+	min-height: 100vh;
+	background: url("images/the scent of apple flowers.jpg")no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+.home.content{
+	max-height: 50rem;
+}
+
+h1{
+	font-size: 50px;
+	text-align: left;
+}
+
+span{
+	font: italic;
+	font-size: 30px;
+	color: #B84159;
+}
+
+ P{
+	font-size: 14px;
+	color: #333333;
+	padding:1rem 0;
+}
+
+.about .row{
+	display: flex;
+	align-items: center;
+	gap:2rem;
+	flex-wrap: wrap;
+	padding:2rem 0;
+	padding-bottom: 3rem;	
+}
+
+.about .row .image-container{
+	flex:1 0 10rem;
+	position: relative;
+}
+
+.about .row .image-container img{
+	width:100%;
+	border:0.5rem solid #FFFFFF;
+	border-radius: .5rem;
+	box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+	height:28rem;
+	object-fit: cover;
+	
+}
+
+.about .row .image-container h3{
+	position: absolute;
+	top:50%; transform: translateY(-50%);
+	font-size: 3rem;
+	background: #FFFFFF;
+	width:100%;
+	padding:1rem 2rem;
+	text-align: center;
+	mix-blend-mode: screen;
+	
+}
+
+.about .row .content{
+	flex:1 1 40rem;
+}
+
+.about .row .content h3{
+	font-size: 3rem;
+	color: #333333;
+	
+}
+
+.about .row .content p{
+	font-size: 1.5rem;
+	color: #999999;
+	padding:.5rem 0;
+	padding-top: 1rem;
+	line-height: 1.5;
+}
+
+.products .box-container{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+	
+	}
+
+.products .box-container .box{
+    flex:1 1 30rem;
+	box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+	border-radius: .5rem;
+	border:.1rem solid rgba(0,0,0,.1);
+	position: relative;
+}
+
+.products .box-container .box .discount{
+	position: absolute;
+	top:1rem; left:1rem;
+	padding:.7rem 1rem;
+	font-size: 2rem;
+	color: #D9667D;
+	background: rgba(255,51,153,.05);
+	z-index: 1;
+	border-radius: .5rem;
+}
+
+.products .box-container .box .image{
+	position: relative;
+	text-align: center;
+	padding-top: 2rem;
+	overflow: hidden;
+	
+}
+
+.products .box-container .box .image img{
+	height: 30rem;
+	
+}
+
+.products .box-container .box:hover .image img{
+	transform: scale(1.1)
+}
+
+.products .box-container .box .contet{
+	padding:2rem;
+	text-align: center;
+}
+
+.products .box-container .box .contet h3{
+	font-size: 2.5rem;
+	color: #333333;
+}
+
+.products .box-container .box .contet price{
+	font-size: 2.5rem;
+	color: #D9667D;
+	font-weight: bolder;
+	padding-top: 1rem;
+}
+
+.products .box-container .box .contet price span{
+	font-size: 1.5rem;
+	color: #999999;
+	font-weight: lighter;
+	padding-top: 1rem;
+	text-decoration: line-through;
+} 
+
+.contact .row{
+	display: flex;
+	flex-wrap: wrap;
+	gap:1.5rem;
+}
+
+.contact .row form{
+	flex:1 1 40rem;
+	padding:2rem 2.5rem;
+	box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+	border:.1rem solid rgba(0,0,0,.1);
+	background: #FFFFFF;
+}
+
+.contact .row form .box{
+	padding:1rem;
+	font-size: 1.7rem;
+	color: #333333;
+    text-transform: none;
+	border:.1rem solid rgba(0,0,0,.1);
+	border-radius: .5rem;
+	margin:.7rem 0;
+	width: 100%;
+}
+
+.contact .row form .box:focus{
+	border-color: #D9667D;
+}
+
+.contact .row form textarea{
+	height: 15rem;
+	resize: none;
+}
+
+footer{background: #F3ECD8;
+	width:100%;
+	height:10rem;
+}
+
+h2{
+  color: #928E4F;
+  text-align: center;
+}
